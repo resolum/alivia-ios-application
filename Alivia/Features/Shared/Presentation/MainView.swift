@@ -95,10 +95,7 @@ struct MainView: View {
                 ComingSoonView(icon: MainTab.alerts.icon, title: "Muy pronto", description: "Aquí recibirás las alertas del hogar, con su prioridad y confirmación.")
             }
         case .history:
-            VStack(spacing: 0) {
-                ScreenHeader(title: MainTab.history.label, onOpenProfile: onOpenNotifications)
-                ComingSoonView(icon: MainTab.history.icon, title: "Muy pronto", description: "Aquí verás los eventos del hogar: comandos de voz, actividades y alertas.")
-            }
+            HistoryView(onOpenNotifications: onOpenNotifications)
         case .agenda:
             AgendaView(onOpenProfile: onOpenNotifications, onOpenMedication: onOpenMedication, onOpenActivity: onOpenActivity,
                        onNewActivity: onNewActivity)

@@ -1,0 +1,9 @@
+# Xcode user-specific state
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# Local Apple configuration and signing material
+GoogleService-Info.plist
+*.p12
+*.mobileprovision
